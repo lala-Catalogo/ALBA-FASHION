@@ -1100,3 +1100,260 @@ footer .derechos {
 
     flex-shrink: 0;
 }
+
+/* ==========================================
+   ALBA FASHION - NUEVA PALETA ROSA
+   SOLO CAMBIOS DE COLORES
+========================================== */
+
+:root {
+    --rosa-fondo: #FBF6F9;
+    --rosa-claro: #F8F2F5;
+    --rosa-suave: #F1E2EC;
+    --rosa-medio: #D9B5CB;
+    --rosa-malva: #B8759A;
+    --malva-oscuro: #925B7B;
+    --texto: #513B4A;
+    --texto-suave: #947B8B;
+    --blanco: #FFFFFF;
+    --borde: #EBD9E5;
+}
+
+/* Fondo y texto general */
+body {
+    background-color: var(--rosa-fondo);
+    color: var(--texto);
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: var(--rosa-suave);
+}
+
+.encabezado h1 {
+    color: var(--texto);
+}
+
+.encabezado p {
+    color: var(--texto-suave);
+}
+
+/* Buscador */
+.buscador-contenedor {
+    background-color: var(--blanco);
+    border-color: var(--borde);
+    box-shadow: 0 3px 12px rgba(146, 91, 123, 0.08);
+}
+
+.icono-busqueda {
+    color: var(--rosa-malva);
+}
+
+#buscar {
+    color: var(--texto);
+}
+
+#buscar::placeholder {
+    color: #B9A1B1;
+}
+
+#limpiar-busqueda {
+    background-color: var(--rosa-malva);
+}
+
+#limpiar-busqueda:hover {
+    background-color: var(--malva-oscuro);
+}
+
+/* Categorías */
+.categorias h2,
+.titulo-populares h2,
+.titulo-productos h2 {
+    color: var(--texto);
+}
+
+.subtitulo,
+.titulo-populares p {
+    color: var(--texto-suave);
+}
+
+.categoria {
+    background-color: var(--blanco);
+    border-color: var(--borde);
+    color: var(--texto);
+}
+
+.categoria:hover {
+    background-color: var(--rosa-suave);
+    border-color: var(--rosa-malva);
+}
+
+.categoria.activa {
+    background-color: var(--rosa-malva);
+    border-color: var(--rosa-malva);
+    color: var(--blanco);
+}
+
+/* Tarjetas de modelos populares */
+.tarjeta-popular {
+    background-color: var(--blanco);
+    box-shadow: 0 4px 16px rgba(146, 91, 123, 0.09);
+}
+
+.tarjeta-popular:hover {
+    box-shadow: 0 9px 22px rgba(146, 91, 123, 0.16);
+}
+
+.foto-popular {
+    background-color: var(--rosa-claro);
+}
+
+.info-popular h3 {
+    color: var(--texto);
+}
+
+.info-popular p {
+    color: var(--rosa-malva);
+}
+
+/* Flechas del carrusel */
+.flecha-popular {
+    color: var(--rosa-malva);
+}
+
+.flecha-popular:hover {
+    color: var(--malva-oscuro);
+}
+
+/* Tarjetas de productos */
+.tarjeta {
+    background-color: var(--blanco);
+    box-shadow: 0 4px 16px rgba(146, 91, 123, 0.09);
+}
+
+.tarjeta:hover {
+    box-shadow: 0 9px 22px rgba(146, 91, 123, 0.16);
+}
+
+.foto-producto {
+    background-color: var(--rosa-claro);
+}
+
+.nombre-producto {
+    color: var(--texto);
+}
+
+.precio-unidad {
+    color: var(--rosa-malva);
+}
+
+.precio-mayor {
+    color: var(--texto-suave);
+}
+
+.texto-tallas,
+.descripcion-producto {
+    color: var(--texto-suave);
+}
+
+.tallas span {
+    background-color: var(--rosa-claro);
+    border-color: var(--borde);
+    color: var(--texto);
+}
+
+/* Productos no encontrados */
+.sin-productos {
+    color: var(--texto-suave);
+}
+
+.sin-productos h3 {
+    color: var(--texto);
+}
+
+/* Modal de productos */
+.modal {
+    background-color: rgba(55, 35, 49, 0.72);
+}
+
+.modal-contenido {
+    background-color: var(--rosa-fondo);
+}
+
+.cerrar-modal {
+    background-color: var(--rosa-suave);
+    color: var(--malva-oscuro);
+}
+
+#titulo-modal {
+    color: var(--texto);
+}
+
+.texto-modal {
+    color: var(--texto-suave);
+}
+
+.foto-color {
+    border: 1px solid var(--borde);
+}
+
+.tallas-modal {
+    color: var(--texto);
+}
+
+/* Botones de WhatsApp */
+.whatsapp {
+    background-color: var(--rosa-malva);
+    color: var(--blanco);
+    box-shadow: 0 4px 15px rgba(146, 91, 123, 0.22);
+}
+
+.whatsapp:hover {
+    background-color: var(--malva-oscuro);
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--rosa-suave);
+    color: var(--texto);
+}
+
+footer h3 {
+    color: var(--texto);
+}
+
+footer .derechos {
+    color: var(--texto-suave);
+}
+
+/* Mantener la paleta en celulares */
+@media (max-width: 550px) {
+    .encabezado {
+        background-color: var(--rosa-suave);
+    }
+
+    .tarjeta,
+    .tarjeta-popular {
+        background-color: var(--blanco);
+    }
+}
+/* LOGO ALBA MÁS GRANDE */
+.logo {
+    width: 420px;
+    max-width: 90%;
+}
+@media (max-width: 550px) {
+    .logo {
+        width: 280px;
+        max-width: 85%;
+    }
+}
+/* WHATSAPP CONSERVA SU VERDE ORIGINAL */
+.whatsapp {
+    background-color: #25D366;
+    color: #FFFFFF;
+}
+
+.whatsapp:hover {
+    background-color: #1DA851;
+}
