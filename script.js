@@ -50,6 +50,40 @@ const productos = [
     },
 
     {
+        nombre: "Biker Suede Gamuza (NUEVO)",
+        categoria: "GAMUZADOS",
+        precioUnidad: 190,
+        precioMayor: 145,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material gamuzado con forro interno, colores segun temporada.",
+        imagen: "imagenes/gamuzados/biker/biker-gamuza2.jpeg",
+        imagenesColores: [
+            "imagenes/gamuzados/biker/biker-gamuza1.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza3.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza4.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza5.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza6.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Blazer Clásico NUEVO",
+        categoria: "BLAZER",
+        precioUnidad: 180,
+        precioMayor: 125,
+        tallas: ["S", "M", "L","XL"],
+        descripcion: "Material catania, colores segun temporada.",
+        imagen: "imagenes/catania/blazer-clasico/blazer-clasico.jpeg",
+        imagenesColores: [
+            "imagenes/catania/blazer-clasico/blazer-clasico1.jpeg",
+            "imagenes/catania/blazer-clasico/blazer-clasico2.jpeg",
+            "imagenes/catania/blazer-clasico/blazer-clasico3.jpeg",
+            "imagenes/catania/blazer-clasico/blazer-clasico4.jpeg"
+        ]
+    },
+
+    {
         nombre: "Crop Cuello Cadete",
         categoria: "GAMUZADOS",
         precioUnidad: 150,
@@ -65,6 +99,23 @@ const productos = [
             "imagenes/gamuzados/crop/crop-gamuza5.jpeg",
             "imagenes/gamuzados/crop/crop-gamuza6.jpeg",
             "imagenes/gamuzados/crop/crop-gamuza7.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Sacos Paño",
+        categoria: "PAÑOS",
+        precioUnidad: 210,
+        precioMayor: 160,
+        tallas: ["S", "M", "L"],
+        descripcion: "Sacos en Paño semi oversize, colores segun temporada.",
+        imagen: "imagenes/paños/saco/saco.jpeg",
+        imagenesColores: [
+            "imagenes/paños/saco/saco1.jpeg",
+            "imagenes/paños/saco/saco2.jpeg",
+            "imagenes/paños/saco/saco3.jpeg",
+            "imagenes/paños/saco/saco4.jpeg",
+            "imagenes/paños/saco/saco5.jpeg"
         ]
     },
 
@@ -123,6 +174,54 @@ const productos = [
     },
 
     {
+        nombre: "Clasico Jean",
+        categoria: "JEANS",
+        precioUnidad: 170,
+        precioMayor: 130,
+        tallas: ["S", "M", "L","G","XL","XXL"],
+        descripcion: "Largo hasta la cadera (con bolsillos internos y externos).",
+        imagen: "imagenes/jeans/clasico/clasico-jean.jpeg",
+        imagenesColores: [
+            "imagenes/jeans/clasico/clasico-jean1.jpeg",
+            "imagenes/jeans/clasico/clasico-jean2.jpeg",
+            "imagenes/jeans/clasico/clasico-jean3.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Camisaco Paño",
+        categoria: "PAÑOS",
+        precioUnidad: 210,
+        precioMayor: 160,
+        tallas: ["S", "M", "L"],
+        descripcion: "Camisaco Oversize en paño.",
+        imagen: "imagenes/paños/camisaco/camisaco.jpeg",
+        imagenesColores: [
+            "imagenes/paños/camisaco/camisaco.jpeg",
+            "imagenes/paños/camisaco/camisaco1.jpeg",
+            "imagenes/paños/camisaco/camisaco2.jpeg",
+            "imagenes/paños/camisaco/camisaco3.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Blazer Crop Catania",
+        categoria: "BLAZER",
+        precioUnidad: 150,
+        precioMayor: 110,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material catania, colores segun temporada.",
+        imagen: "imagenes/catania/blazer-crop/blazer-crop.jpeg",
+        imagenesColores: [
+            "imagenes/catania/blazer-crop/blazer-crop1.jpeg",
+            "imagenes/catania/blazer-crop/blazer-crop2.jpeg",
+            "imagenes/catania/blazer-crop/blazer-crop3.jpeg",
+            "imagenes/catania/blazer-crop/blazer-crop4.jpeg",
+            "imagenes/catania/blazer-crop/blazer-crop5.jpeg"
+        ]
+    },
+
+    {
         nombre: "Oversize Jean",
         categoria: "JEANS",
         precioUnidad: 180,
@@ -134,6 +233,55 @@ const productos = [
             "imagenes/jeans/casaca/casaca-jean1.jpeg",
             "imagenes/jeans/casaca/casaca-jean2.jpeg",
             "imagenes/jeans/casaca/casaca-jean3.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Cargo Crop Jean ",
+        categoria: "JEANS",
+        precioUnidad: 170,
+        precioMayor: 130,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material 100% algodon, CUELLO CLASICO.",
+        imagen: "imagenes/jeans/crop/crop-jean.jpeg",
+        imagenesColores: [
+            "imagenes/jeans/crop/crop-jean.jpeg",
+            "imagenes/jeans/crop/crop-jean1.jpeg",
+            "imagenes/jeans/crop/crop-jean2.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Aviador Frisado",
+        categoria: "FRISADOS",
+        precioUnidad: 220,
+        precioMayor: 140,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material cuero volcado con pelo oso, colores segun temporada.",
+        imagen: "imagenes/frisados/aviador/aviador.jpeg",
+        imagenesColores: [
+            "imagenes/frisados/aviador/aviador1.jpeg",
+            "imagenes/frisados/aviador/aviador2.jpeg",
+            "imagenes/frisados/aviador/aviador3.jpeg",
+            "imagenes/frisados/aviador/aviador4.jpeg",
+            "imagenes/frisados/aviador/aviador5.jpeg",
+            "imagenes/frisados/aviador/aviador6.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Cargo Crop Jean Cadete",
+        categoria: "JEANS",
+        precioUnidad: 170,
+        precioMayor: 130,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material 100% algodon, CUELLO CADETE.",
+        imagen: "imagenes/jeans/crop-cadete/crop-cadete.jpeg",
+        imagenesColores: [
+            "imagenes/jeans/crop-cadete/crop-cadete1.jpeg",
+            "imagenes/jeans/crop-cadete/crop-cadete2.jpeg",
+            "imagenes/jeans/crop-cadete/crop-cadete3.jpeg",
+            "imagenes/jeans/crop-cadete/crop-cadete4.jpeg"
         ]
     },
 
@@ -171,14 +319,16 @@ const productos = [
     },
 
     {
-        nombre: "Gabardina Crop",
+        nombre: "Gabardina Suede",
         categoria: "GAMUZADOS",
         precioUnidad: 210,
         precioMayor: 160,
         tallas: ["S", "M", "L"],
         descripcion: "Material suede gamuza con forro interno, colores segun temporada.",
-        imagen: "imagenes/gamuzados/gabardina/gabardina-crop.jpeg",
+        imagen: "imagenes/gamuzados/gabardina/gabardina-crop6.jpeg",
         imagenesColores: [
+            "imagenes/gamuzados/gabardina/gabardina-crop6.jpeg",
+            "imagenes/gamuzados/gabardina/gabardina-crop7.jpeg",
             "imagenes/gamuzados/gabardina/gabardina-crop1.jpeg",
             "imagenes/gamuzados/gabardina/gabardina-crop2.jpeg",
             "imagenes/gamuzados/gabardina/gabardina-crop3.jpeg",
@@ -194,11 +344,30 @@ const productos = [
         precioMayor: 150,
         tallas: ["S", "M", "L"],
         descripcion: "Jean pre lavado 100% algodón, colores según temporada.",
-        imagen: "imagenes/jeans/napoleon/napoleon-jean.jpeg",
+        imagen: "imagenes/jeans/napoleon/napoleonjean1.jpeg",
         imagenesColores: [
+            "imagenes/jeans/napoleon/napoleonjean1.jpeg",
             "imagenes/jeans/napoleon/napoleon-jean.jpeg",
             "imagenes/jeans/napoleon/napoleon-jean1.jpeg",
             "imagenes/jeans/napoleon/napoleon-jean2.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Aviador Gamulan",
+        categoria: "FRISADOS",
+        precioUnidad: 270,
+        precioMayor: 200,
+        tallas: ["S", "M", "L"],
+        descripcion: "Colores segun temporada.",
+        imagen: "imagenes/frisados/gamulan/gamulan.jpeg",
+        imagenesColores: [
+            "imagenes/frisados/gamulan/gamulan1.jpeg",
+            "imagenes/frisados/gamulan/gamulan2.jpeg",
+            "imagenes/frisados/gamulan/gamulan3.jpeg",
+            "imagenes/frisados/gamulan/gamulan4.jpeg",
+            "imagenes/frisados/gamulan/gamulan5.jpeg",
+            "imagenes/frisados/gamulan/gamulan6.jpeg"
         ]
     },
 
@@ -249,6 +418,36 @@ const productos = [
             "imagenes/cueros/bombers/bom-cueros-part1.jpeg",
             "imagenes/cueros/bombers/bom-cueros-part2.jpeg",
             "imagenes/cueros/bombers/bom-cueros-part3.jpeg"
+        ]
+    },
+
+     {
+        nombre: "Casaca Animal Print con Cierre",
+        categoria: "GAMUZADOS",
+        precioUnidad: 180,
+        precioMayor: 120,
+        tallas: ["S", "M", "L"],
+        descripcion: "Chaqueta suede gamuza con forro interno, disponible en 4 colores.",
+        imagen: "imagenes/gamuzados/animal-print-cierre/animal-print-cierre.jpeg",
+        imagenesColores: [
+            "imagenes/gamuzados/animal-print-cierre/animal-print-cierre.jpeg",
+            "imagenes/gamuzados/animal-print-cierre/animal-print-cierre1.jpeg",
+            "imagenes/gamuzados/animal-print-cierre/animal-print-cierre2.jpeg",
+            "imagenes/gamuzados/animal-print-cierre/animal-print-cierre3.jpeg",
+            "imagenes/gamuzados/animal-print-cierre/animal-print-cierre4.jpeg"
+        ]
+    },
+
+     {
+        nombre: "Casaca Animal Print",
+        categoria: "GAMUZADOS",
+        precioUnidad: 170,
+        precioMayor: 110,
+        tallas: ["S", "M", "L"],
+        descripcion: "Chaqueta suede gamuza, disponible en 4 colores.",
+        imagen: "imagenes/gamuzados/animal-print/animal-print.jpeg",
+        imagenesColores: [
+            "imagenes/gamuzados/animal-print/animal-print.jpeg"
         ]
     },
 
