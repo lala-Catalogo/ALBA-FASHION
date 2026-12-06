@@ -998,3 +998,492 @@ botones.forEach(boton => {
 
 mostrarPopulares();
 mostrarProductos();
+
+/* ==========================================
+   ALBA FASHION - MODELOS PREMIUM
+   SECCION ADICIONAL, NO MODIFICA LO ANTERIOR
+========================================== */
+
+// DATOS DE LOS MODELOS PREMIUM
+const modelosPremium = [
+    {
+        nombre: "HOMBROS DESCUBIERTOS",
+        precioUnidad: 160,
+        precioMayor: 110,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma oversize.",
+        imagen: "imagenes/tejidos/tejido2.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido2.jpeg",
+            "imagenes/tejidos/tejido22.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CAMISA BÁSICA",
+        precioUnidad: 180,
+        precioMayor: 148,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma oversize.",
+        imagen: "imagenes/tejidos/tejido3.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido3.jpeg",
+            "imagenes/tejidos/tejido33.jpeg"
+        ]
+    },
+
+    {
+        nombre: "TAPADO CROP",
+        precioUnidad: 140,
+        precioMayor: 105,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma normal.",
+        imagen: "imagenes/tejidos/tejido4.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido4.jpeg",
+            "imagenes/tejidos/tejido44.jpeg"
+        ]
+    },
+
+    {
+        nombre: "TAPADO MANGA CORTA",
+        precioUnidad: 160,
+        precioMayor: 125,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma normal.",
+        imagen: "imagenes/tejidos/tejido5.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido5.jpeg",
+            "imagenes/tejidos/tejido55.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CUELLO REDONDO HILO DELGADO",
+        precioUnidad: 165,
+        precioMayor: 125,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma normal.",
+        imagen: "imagenes/tejidos/tejido12.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido12.jpeg",
+            "imagenes/tejidos/tejido1212.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CLASICA, CUELLO ALTO",
+        precioUnidad: 210,
+        precioMayor: 165,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma Oversize.",
+        imagen: "imagenes/tejidos/tejido6.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido6.jpeg",
+            "imagenes/tejidos/tejido66.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CARDIGAN OVERSIZE",
+        precioUnidad: 220,
+        precioMayor: 170,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma oversize.",
+        imagen: "imagenes/tejidos/tejido1.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido1.jpeg",
+            "imagenes/tejidos/tejido11.jpeg"
+        ]
+    },
+
+    {
+        nombre: "BÁSICO CUELLO V",
+        precioUnidad: 210,
+        precioMayor: 160,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma oversize.",
+        imagen: "imagenes/tejidos/tejido7.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido7.jpeg",
+            "imagenes/tejidos/tejido77.jpeg"
+        ]
+    },
+
+    {
+        nombre: "BÁSICO MANGA LARGA",
+        precioUnidad: 180,
+        precioMayor: 145,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma oversize.",
+        imagen: "imagenes/tejidos/tejido8.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido8.jpeg",
+            "imagenes/tejidos/tejido88.jpeg"
+        ]
+    },
+
+    {
+        nombre: "PONCHO MANGA LARGA",
+        precioUnidad: 160,
+        precioMayor: 115,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma normal.",
+        imagen: "imagenes/tejidos/tejido10.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido10.jpeg",
+            "imagenes/tejidos/tejido1010.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CARDIGANS CUELLO REDONDO",
+        precioUnidad: 195,
+        precioMayor: 150,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma OVERSIZE.",
+        imagen: "imagenes/tejidos/tejido11-11.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido11-11.jpeg",
+            "imagenes/tejidos/tejido11-111.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CUELLO TORTUGA",
+        precioUnidad: 210,
+        precioMayor: 160,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma OVERSIZE.",
+        imagen: "imagenes/tejidos/tejido13.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido13.jpeg",
+            "imagenes/tejidos/tejido1313.jpeg"
+        ]
+    },
+
+    {
+        nombre: "BÁSICO HILO GRUESO",
+        precioUnidad: 210,
+        precioMayor: 165,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma OVERSIZE.",
+        imagen: "imagenes/tejidos/tejido14.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido14.jpeg",
+            "imagenes/tejidos/tejido1414.jpeg"
+        ]
+    },
+
+    {
+        nombre: "CANGURO",
+        precioUnidad: 185,
+        precioMayor: 150,
+        tallas: ["TALLA ÚNICA"],
+        descripcion: "Horma normal.",
+        imagen: "imagenes/tejidos/tejido9.jpeg",
+        imagenesColores: [
+            "imagenes/tejidos/tejido9.jpeg",
+            "imagenes/tejidos/tejido99.jpeg",
+            "imagenes/tejidos/tejido999.jpeg"
+        ]
+    }
+
+];
+
+
+/* ==========================================
+   ESTILOS DE MODELOS PREMIUM
+========================================== */
+
+const estilosPremium = document.createElement("style");
+
+estilosPremium.textContent = `
+.seccion-premium {
+    width: 100%;
+    max-width: 1500px;
+    margin: 10px auto 35px;
+    padding: 20px 65px;
+}
+
+.titulo-premium {
+    margin-bottom: 22px;
+}
+
+.titulo-premium h2 {
+    color: var(--texto);
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.titulo-premium p {
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.contenedor-premium {
+    position: relative;
+    width: 100%;
+}
+
+.carrusel-premium {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.carrusel-premium::-webkit-scrollbar {
+    display: none;
+}
+
+.lista-premium {
+    display: flex;
+    gap: 22px;
+    width: max-content;
+    padding: 5px 2px 15px;
+}
+
+.tarjeta-premium {
+    flex: 0 0 220px;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(146, 91, 123, 0.09);
+    scroll-snap-align: start;
+    transition: transform .3s ease;
+}
+
+.tarjeta-premium:hover {
+    transform: translateY(-5px);
+}
+
+.foto-premium {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    background: var(--rosa-claro);
+    cursor: pointer;
+}
+
+.info-premium {
+    padding: 15px 13px 17px;
+}
+
+.info-premium h3 {
+    color: var(--texto);
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.info-premium p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.info-premium .unidad-premium {
+    color: var(--rosa-malva);
+    font-weight: 700;
+}
+
+.info-premium .mayor-premium {
+    color: var(--texto-suave);
+    font-weight: 600;
+}
+
+.flecha-premium {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 55px;
+    height: 85px;
+    border: none;
+    background: transparent;
+    color: var(--rosa-malva);
+    font-size: 65px;
+    cursor: pointer;
+}
+
+.flecha-premium:hover {
+    color: var(--malva-oscuro);
+}
+
+.flecha-premium.izquierda {
+    left: -55px;
+}
+
+.flecha-premium.derecha {
+    right: -55px;
+}
+
+@media (max-width: 800px) {
+    .seccion-premium {
+        padding: 18px 45px;
+    }
+
+    .tarjeta-premium {
+        flex-basis: 195px;
+    }
+}
+
+@media (max-width: 550px) {
+    .seccion-premium {
+        padding: 15px 35px;
+        margin-bottom: 25px;
+    }
+
+    .titulo-premium h2 {
+        font-size: 20px;
+    }
+
+    .titulo-premium p {
+        font-size: 11px;
+    }
+
+    .tarjeta-premium {
+        flex-basis: 155px;
+        border-radius: 12px;
+    }
+
+    .info-premium {
+        padding: 11px 9px 13px;
+    }
+
+    .info-premium h3 {
+        font-size: 14px;
+    }
+
+    .info-premium p {
+        font-size: 11px;
+    }
+
+    .flecha-premium {
+        width: 35px;
+        font-size: 48px;
+    }
+
+    .flecha-premium.izquierda {
+        left: -32px;
+    }
+
+    .flecha-premium.derecha {
+        right: -32px;
+    }
+}
+`;
+
+document.head.appendChild(estilosPremium);
+
+
+/* ==========================================
+   CREAR SECCION PREMIUM
+========================================== */
+
+function mostrarModelosPremium() {
+
+    const populares = document.querySelector(".modelos-populares");
+
+    if (!populares) return;
+
+    const seccion = document.createElement("section");
+    seccion.className = "seccion-premium";
+
+    seccion.innerHTML = `
+        <div class="titulo-premium">
+            <h2>TEJIDOS PREMIUM (EDICIÓN LIMITADA)</h2>
+            <p>Descubre nuestras prendas especiales, colección exclusiva ♡</p>
+        </div>
+
+        <div class="contenedor-premium">
+
+            <button class="flecha-premium izquierda"
+                    id="anterior-premium">
+                ‹
+            </button>
+
+            <div class="carrusel-premium"
+                 id="carrusel-premium">
+
+                <div class="lista-premium"
+                     id="lista-premium">
+                </div>
+
+            </div>
+
+            <button class="flecha-premium derecha"
+                    id="siguiente-premium">
+                ›
+            </button>
+
+        </div>
+    `;
+
+    populares.parentNode.insertBefore(seccion, populares);
+
+    const listaPremium = document.getElementById("lista-premium");
+
+    modelosPremium.forEach(producto => {
+
+        const tarjeta = document.createElement("div");
+        tarjeta.className = "tarjeta-premium";
+
+        tarjeta.innerHTML = `
+            <img src="${producto.imagen}"
+                 alt="${producto.nombre}"
+                 class="foto-premium">
+
+            <div class="info-premium">
+
+                <h3>${producto.nombre}</h3>
+
+                <p class="unidad-premium">
+                    Unidad: Bs. ${producto.precioUnidad}
+                </p>
+
+                <p class="mayor-premium">
+                    Por mayor: Bs. ${producto.precioMayor}
+                </p>
+
+            </div>
+        `;
+
+        tarjeta.querySelector(".foto-premium")
+            .addEventListener("click", () => {
+                abrirModal(producto);
+            });
+
+        listaPremium.appendChild(tarjeta);
+    });
+
+
+    // FLECHAS DEL CARRUSEL
+
+    document.getElementById("siguiente-premium")
+        .addEventListener("click", () => {
+
+            document.getElementById("carrusel-premium")
+                .scrollBy({
+                    left: 300,
+                    behavior: "smooth"
+                });
+        });
+
+    document.getElementById("anterior-premium")
+        .addEventListener("click", () => {
+
+            document.getElementById("carrusel-premium")
+                .scrollBy({
+                    left: -300,
+                    behavior: "smooth"
+                });
+        });
+}
+
+
+// INICIAR MODELOS PREMIUM
+mostrarModelosPremium();
