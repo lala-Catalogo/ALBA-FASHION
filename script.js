@@ -720,6 +720,21 @@ function actualizarPopulares() {
     seccionPopulares.style.display = mostrar ? "block" : "none";
 }
 
+function actualizarPremium() {
+    const seccionPremium = document.querySelector(".seccion-premium");
+    const buscador = document.getElementById("buscador");
+
+    if (!seccionPremium) return;
+
+    const categoriaTodas =
+        categoriaActual.toLowerCase() === "todas" ||
+        categoriaActual.toLowerCase() === "todos";
+
+    const busquedaVacia = !buscador || buscador.value.trim() === "";
+
+    seccionPremium.style.display =
+        categoriaTodas && busquedaVacia ? "block" : "none";
+}
 
 /* =========================================
    MOSTRAR PRODUCTOS
@@ -733,6 +748,7 @@ function mostrarProductos() {
     const texto = buscador.value.toLowerCase().trim();
 
     actualizarPopulares();
+    actualizarPremium();
 
     const filtrados = productos.filter(producto => {
         const coincideNombre =
@@ -1502,6 +1518,6 @@ function mostrarModelosPremium() {
         });
 }
 
-
 // INICIAR MODELOS PREMIUM
 mostrarModelosPremium();
+actualizarPremium();
