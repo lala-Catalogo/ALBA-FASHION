@@ -18,6 +18,23 @@ const productos = [
             "imagenes/paños/bombers/bom-paño-col2.jpeg"
         ]
     },
+
+    {
+        nombre: "Chanel de paño",
+        categoria: "PAÑOS",
+        precioUnidad: 210,
+        precioMayor: 160,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material paño peinado con forro por dentro, horma normal.",
+        imagen: "imagenes/paños/chanel/chanelpaño.jpeg",
+        imagenesColores: [
+            "imagenes/paños/chanel/chanelpaño.jpeg",
+            "imagenes/paños/chanel/chanel-paño.jpeg",
+            "imagenes/paños/chanel/chan-paño-col1.jpeg",
+            "imagenes/paños/chanel/chan-paño-col2.jpeg"
+        ]
+    },
+
     {
         nombre: "Napoleon Paño",
         categoria: "PAÑOS",
@@ -34,36 +51,17 @@ const productos = [
     },
 
     {
-        nombre: "Napoleon Suede",
-        categoria: "GAMUZADOS",
-        precioUnidad: 210,
-        precioMayor: 155,
+        nombre: "Camisaco Jean",
+        categoria: "JEANS",
+        precioUnidad: 180,
+        precioMayor: 140,
         tallas: ["S", "M", "L"],
-        descripcion: "Material gamuzado con forro interno.",
-        imagen: "imagenes/gamuzados/napoleon/napoleon-suede.jpeg",
+        descripcion: "Jean pre lavado 100% algodon,corte oversize.",
+        imagen: "imagenes/jeans/camisacos/camisaco-jean.jpeg",
         imagenesColores: [
-            "imagenes/gamuzados/napoleon/napoleon-suede1.jpeg",
-            "imagenes/gamuzados/napoleon/napoleon-suede2.jpeg",
-            "imagenes/gamuzados/napoleon/napoleon-suede3.jpeg",
-            "imagenes/gamuzados/napoleon/napoleon-suede4.jpeg"
-        ]
-    },
-
-    {
-        nombre: "Biker Suede Gamuza (NUEVO)",
-        categoria: "GAMUZADOS",
-        precioUnidad: 190,
-        precioMayor: 145,
-        tallas: ["S", "M", "L"],
-        descripcion: "Material gamuzado con forro interno, colores segun temporada.",
-        imagen: "imagenes/gamuzados/biker/biker-gamuza2.jpeg",
-        imagenesColores: [
-            "imagenes/gamuzados/biker/biker-gamuza1.jpeg",
-            "imagenes/gamuzados/biker/biker-gamuza.jpeg",
-            "imagenes/gamuzados/biker/biker-gamuza3.jpeg",
-            "imagenes/gamuzados/biker/biker-gamuza4.jpeg",
-            "imagenes/gamuzados/biker/biker-gamuza5.jpeg",
-            "imagenes/gamuzados/biker/biker-gamuza6.jpeg"
+            "imagenes/jeans/camisacos/camisaco-jean1.jpeg",
+            "imagenes/jeans/camisacos/camisaco-jean2.jpeg",
+            "imagenes/jeans/camisacos/camisaco-jean3.jpeg"
         ]
     },
 
@@ -126,7 +124,7 @@ const productos = [
         precioMayor: 165,
         tallas: ["S", "M", "L"],
         descripcion: "Material suede gamuza, casaca oversize con forro, colores segun temporada.",
-        imagen: "imagenes/gamuzados/bomber/bomber-suede.jpeg",
+        imagen: "imagenes/gamuzados/bomber/bombergamuza.jpeg",
         imagenesColores: [
             "imagenes/gamuzados/bomber/bomber-suede1.jpeg",
             "imagenes/gamuzados/bomber/bomber-suede2.jpeg",
@@ -136,6 +134,25 @@ const productos = [
             "imagenes/gamuzados/bomber/bomber-suede6.jpeg",
             "imagenes/gamuzados/bomber/bomber-suede7.jpeg",
             "imagenes/gamuzados/bomber/bomber-suede8.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Casaca Cuello Cadete",
+        categoria: "GAMUZADOS",
+        precioUnidad: 190,
+        precioMayor: 145,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material suede gamuza con forro interno, colores segun temporada.",
+        imagen: "imagenes/gamuzados/casaca-cadete/cadetesuede.jpeg",
+        imagenesColores: [
+            "imagenes/gamuzados/casaca-cadete/cadetesuede.jpeg",
+            "imagenes/gamuzados/casaca-cadete/casaca-cadete.jpeg",
+            "imagenes/gamuzados/casaca-cadete/casaca-cadete1.jpeg",
+            "imagenes/gamuzados/casaca-cadete/casaca-cadete2.jpeg",
+            "imagenes/gamuzados/casaca-cadete/casaca-cadete3.jpeg",
+            "imagenes/gamuzados/casaca-cadete/casaca-cadete4.jpeg",
+            "imagenes/gamuzados/casaca-cadete/casaca-cadete5.jpeg"
         ]
     },
 
@@ -153,23 +170,6 @@ const productos = [
             "imagenes/paños/casacas/casaca-paño3.jpeg",
             "imagenes/paños/casacas/casaca-paño4.jpeg",
             "imagenes/paños/casacas/casaca-paño5.jpeg"
-        ]
-    },
-
-    {
-        nombre: "Casaca Cuello Cadete",
-        categoria: "GAMUZADOS",
-        precioUnidad: 190,
-        precioMayor: 145,
-        tallas: ["S", "M", "L"],
-        descripcion: "Material suede gamuza con forro interno, colores segun temporada.",
-        imagen: "imagenes/gamuzados/casaca-cadete/casaca-cadete.jpeg",
-        imagenesColores: [
-            "imagenes/gamuzados/casaca-cadete/casaca-cadete1.jpeg",
-            "imagenes/gamuzados/casaca-cadete/casaca-cadete2.jpeg",
-            "imagenes/gamuzados/casaca-cadete/casaca-cadete3.jpeg",
-            "imagenes/gamuzados/casaca-cadete/casaca-cadete4.jpeg",
-            "imagenes/gamuzados/casaca-cadete/casaca-cadete5.jpeg"
         ]
     },
 
@@ -201,6 +201,40 @@ const productos = [
             "imagenes/paños/camisaco/camisaco1.jpeg",
             "imagenes/paños/camisaco/camisaco2.jpeg",
             "imagenes/paños/camisaco/camisaco3.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Napoleon Suede",
+        categoria: "GAMUZADOS",
+        precioUnidad: 210,
+        precioMayor: 155,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material gamuzado con forro interno.",
+        imagen: "imagenes/gamuzados/napoleon/napoleon-suede.jpeg",
+        imagenesColores: [
+            "imagenes/gamuzados/napoleon/napoleon-suede1.jpeg",
+            "imagenes/gamuzados/napoleon/napoleon-suede2.jpeg",
+            "imagenes/gamuzados/napoleon/napoleon-suede3.jpeg",
+            "imagenes/gamuzados/napoleon/napoleon-suede4.jpeg"
+        ]
+    },
+
+    {
+        nombre: "Biker Suede Gamuza (NUEVO)",
+        categoria: "GAMUZADOS",
+        precioUnidad: 190,
+        precioMayor: 145,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material gamuzado con forro interno, colores segun temporada.",
+        imagen: "imagenes/gamuzados/biker/biker-gamuza2.jpeg",
+        imagenesColores: [
+            "imagenes/gamuzados/biker/biker-gamuza1.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza3.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza4.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza5.jpeg",
+            "imagenes/gamuzados/biker/biker-gamuza6.jpeg"
         ]
     },
 
@@ -256,7 +290,7 @@ const productos = [
         categoria: "FRISADOS",
         precioUnidad: 220,
         precioMayor: 140,
-        tallas: ["S", "M", "L"],
+        tallas: ["S", "M", "L","XL"],
         descripcion: "Material cuero volcado con pelo oso, colores segun temporada.",
         imagen: "imagenes/frisados/aviador/aviador.jpeg",
         imagenesColores: [
@@ -325,8 +359,9 @@ const productos = [
         precioMayor: 160,
         tallas: ["S", "M", "L"],
         descripcion: "Material suede gamuza con forro interno, colores segun temporada.",
-        imagen: "imagenes/gamuzados/gabardina/gabardina-crop6.jpeg",
+        imagen: "imagenes/gamuzados/gabardina/gabardinasuede.jpeg",
         imagenesColores: [
+            "imagenes/gamuzados/gabardina/gabardinasuede.jpeg",
             "imagenes/gamuzados/gabardina/gabardina-crop6.jpeg",
             "imagenes/gamuzados/gabardina/gabardina-crop7.jpeg",
             "imagenes/gamuzados/gabardina/gabardina-crop1.jpeg",
@@ -358,7 +393,7 @@ const productos = [
         categoria: "FRISADOS",
         precioUnidad: 270,
         precioMayor: 200,
-        tallas: ["S", "M", "L"],
+        tallas: ["S", "M", "L","XL"],
         descripcion: "Colores segun temporada.",
         imagen: "imagenes/frisados/gamulan/gamulan.jpeg",
         imagenesColores: [
@@ -410,8 +445,10 @@ const productos = [
         precioMayor: 165,
         tallas: ["S", "M", "L"],
         descripcion: "ECO Cuero con forro por dentro, estilo oversize.",
-        imagen: "imagenes/cueros/bombers/bombercuero.jpeg",
+        imagen: "imagenes/cueros/bombers/bombercuero22.jpeg",
         imagenesColores: [
+            "imagenes/cueros/bombers/bombercuero22.jpeg",
+            "imagenes/cueros/bombers/bombercuero.jpeg",
             "imagenes/cueros/bombers/bomber-cuero2.jpeg",
             "imagenes/cueros/bombers/bomber-cuero3.jpeg",
             "imagenes/cueros/bombers/bomber-cuero.jpeg",
@@ -428,8 +465,9 @@ const productos = [
         precioMayor: 120,
         tallas: ["S", "M", "L"],
         descripcion: "Chaqueta suede gamuza con forro interno, disponible en 4 colores.",
-        imagen: "imagenes/gamuzados/animal-print-cierre/animal-print-cierre.jpeg",
+        imagen: "imagenes/gamuzados/animal-print-cierre/animalprintcierre.jpeg",
         imagenesColores: [
+            "imagenes/gamuzados/animal-print-cierre/animalprintcierre.jpeg",
             "imagenes/gamuzados/animal-print-cierre/animal-print-cierre.jpeg",
             "imagenes/gamuzados/animal-print-cierre/animal-print-cierre1.jpeg",
             "imagenes/gamuzados/animal-print-cierre/animal-print-cierre2.jpeg",
@@ -445,24 +483,10 @@ const productos = [
         precioMayor: 110,
         tallas: ["S", "M", "L"],
         descripcion: "Chaqueta suede gamuza, disponible en 4 colores.",
-        imagen: "imagenes/gamuzados/animal-print/animal-print.jpeg",
+        imagen: "imagenes/gamuzados/animal-print/suedeanimalprint.jpeg",
         imagenesColores: [
+            "imagenes/gamuzados/animal-print/suedeanimalprint.jpeg",
             "imagenes/gamuzados/animal-print/animal-print.jpeg"
-        ]
-    },
-
-    {
-        nombre: "Camisaco Jean",
-        categoria: "JEANS",
-        precioUnidad: 180,
-        precioMayor: 140,
-        tallas: ["S", "M", "L"],
-        descripcion: "Jean pre lavado 100% algodon,corte oversize.",
-        imagen: "imagenes/jeans/camisacos/camisaco-jean.jpeg",
-        imagenesColores: [
-            "imagenes/jeans/camisacos/camisaco-jean1.jpeg",
-            "imagenes/jeans/camisacos/camisaco-jean2.jpeg",
-            "imagenes/jeans/camisacos/camisaco-jean3.jpeg"
         ]
     },
 
@@ -540,8 +564,10 @@ const productos = [
         precioMayor: 115,
         tallas: ["S", "M", "L"],
         descripcion: "Material gamuzado (suede), horma normal.",
-        imagen: "imagenes/gamuzados/casacas/casaca-suede.jpeg",
+        imagen: "imagenes/gamuzados/casacas/casacasuede.jpeg",
         imagenesColores: [
+            "imagenes/gamuzados/casacas/casacasuede.jpeg",
+            "imagenes/gamuzados/casacas/casaca-suede.jpeg",
             "imagenes/gamuzados/casacas/cas-suede-col1.jpeg",
             "imagenes/gamuzados/casacas/cas-suede-col2.jpeg",
             "imagenes/gamuzados/casacas/cas-suede-col3.jpeg"
@@ -615,20 +641,6 @@ const productos = [
     },
 
     {
-        nombre: "Chanel de paño",
-        categoria: "PAÑOS",
-        precioUnidad: 210,
-        precioMayor: 160,
-        tallas: ["S", "M", "L"],
-        descripcion: "Material paño peinado con forro por dentro, horma normal.",
-        imagen: "imagenes/paños/chanel/chanel-paño.jpeg",
-        imagenesColores: [
-            "imagenes/paños/chanel/chan-paño-col1.jpeg",
-            "imagenes/paños/chanel/chan-paño-col2.jpeg"
-        ]
-    },
-
-    {
         nombre: "Gabardina de paño",
         categoria: "PAÑOS",
         precioUnidad: 210,
@@ -673,16 +685,22 @@ let modalAbiertoEnHistorial = false;
 ========================================= */
 
 const nombresPopulares = [
-    "Bomber de paño",
-    "Napoleon Suede",
-    "Oversize Jean",
-    "Blazer manga 3/4",
-    "Bomber Cuero",
+    "Bomber Gamuza",
+    "Camisaco Jean",
     "Chanel de paño",
+    "Bomber Cuero",
+    "Napoleon Paño",
+    "Sacos Paño",
+    "Blazer manga 3/4",
+    "Napoleon Suede",
+    "Casaca Cuello Cadete",
+    "Aviador Frisado",
     "Bomber Cuero Cadete",
     "Casaca suede",
+    "Gabardina Suede",
     "Casaca Carnero",
-    "Jacket cadete"
+    "Bomber Corderoy",
+    "Biker Cuero"
 ];
 
 let categoriaActual = "Todas";
