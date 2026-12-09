@@ -101,6 +101,26 @@ const productos = [
     },
 
     {
+        nombre: "Chalecos Jean",
+        categoria: "JEANS",
+        precioUnidad: 140,
+        precioMayor: 105,
+        tallas: ["S", "M", "L"],
+        descripcion: "Material jeans (tonos azules), Drill (colores), 100% aldogón.",
+        imagen: "imagenes/jeans/chaleco/chaleco.jpeg",
+        imagenesColores: [
+            "imagenes/jeans/chaleco/chaleco.jpeg",
+            "imagenes/jeans/chaleco/chaleco1.jpeg",
+            "imagenes/jeans/chaleco/chaleco2.jpeg",
+            "imagenes/jeans/chaleco/chaleco3.jpeg",
+            "imagenes/jeans/chaleco/chaleco4.jpeg",
+            "imagenes/jeans/chaleco/chaleco5.jpeg",
+            "imagenes/jeans/chaleco/chaleco6.jpeg",
+            "imagenes/jeans/chaleco/chaleco7.jpeg",
+        ]
+    },
+
+    {
         nombre: "Sacos Paño",
         categoria: "PAÑOS",
         precioUnidad: 210,
@@ -395,8 +415,10 @@ const productos = [
         precioMayor: 200,
         tallas: ["S", "M", "L","XL"],
         descripcion: "Colores segun temporada.",
-        imagen: "imagenes/frisados/gamulan/gamulan.jpeg",
+        imagen: "imagenes/frisados/gamulan/aviadorgamulan22.jpeg",
         imagenesColores: [
+            "imagenes/frisados/gamulan/aviadorgamulan22.jpeg",
+            "imagenes/frisados/gamulan/gamulan.jpeg",
             "imagenes/frisados/gamulan/gamulan1.jpeg",
             "imagenes/frisados/gamulan/gamulan2.jpeg",
             "imagenes/frisados/gamulan/gamulan3.jpeg",
@@ -596,8 +618,9 @@ const productos = [
         precioMayor: 145,
         tallas: ["S", "M", "L"],
         descripcion: "Material eco cuero, con forro por dentro.",
-        imagen: "imagenes/cueros/bikers/bikercuero.jpeg",
+        imagen: "imagenes/cueros/bikers/BIKERCUERO22.jpeg",
         imagenesColores: [
+            "imagenes/cueros/bikers/bikercuero.jpeg",
             "imagenes/cueros/bikers/biker-cuero-col1.jpeg",
             "imagenes/cueros/bikers/biker-cuero-col2.jpeg",
             "imagenes/cueros/bikers/biker-cuero-col3.jpeg",
